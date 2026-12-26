@@ -1,6 +1,7 @@
-### Hi there 👋
+### Hi, I'm Varsha 👋
 
-- 🔭 I’m currently working on a React Resume Generator
-- 🌱 I’m currently learning more Gen AI & React
-- 🤔 I’m looking for help with learning more about Gen AI (if you have any cool project recommendations, feel free to email me)
-- 💬 Ask me about JavaScript, React, HTML, CSS, Angular
+Full-stack engineer, frontend-heavy. I build AI-native web apps.
+
+**Stack:** TypeScript · React · Next.js · Angular · Python · Node.js · Postgres  
+**AI:** agents · tool use · MCP · RAG · evals · streaming UI  
+**Now:** building an AI resume generator in React
